@@ -9,3 +9,5 @@ There are way more details how to use the tools, but here are the main details.
 3. Running the clock
 4. Custom worklogs
 5. Statistics
+
+![Save clock](imgs/save_clock.gif)
