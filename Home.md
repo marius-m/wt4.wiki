@@ -14,6 +14,6 @@ There are way more details how to use the tools, but here are the main aspects t
 You can use the app even without the connection to JIRA, but to take full advangage of the app, it's recommended to connect. 
 
 There are two types of connections
-- Basic - most common one, easiest to set-up (This is probably probably you wanna use)
+- [Basic](Set-up-Basic) - most common one, easiest to set-up (This is probably probably you wanna use)
 - [OAuth](Set-up-Auth) - more secure, but requires an additional set-up
 
