@@ -8,9 +8,7 @@ Table of contents:
 
 1. [Set-up to JIRA account](#Set-up)
 2. [Main screen](#Main-screen)
-3. Running the clock
-4. Custom worklogs
-5. Summary
+3. Saving worklogs
 
 ## Set-up
 You can use the app even without the connection to JIRA, but to take full advangage of the app, it's recommended to connect. 
@@ -39,3 +37,33 @@ Main screen presents your whole day's worklogs.
 5. Last time synchronized with JIRA
    - This action occurs automatically or can be triggered by pressing on it
 
+#### Shortcuts
+- Press `cmd + s` / `ctrl + s` will activate 'Save' of new ticket 
+- Press and hold `alt` will enter 'Edit' mode
+   
+#### Pro tips
+- Double click on empty space will create new worklog
+- Secondary mouse click may show more options
+- Change the scale of current display by context menu (secondary click on empty calendar space)
+- Pressing and holding 'alt' will let you actively edit worklogs
+
+## Saving worklogs
+There are multiple ways to save / edit worklogs
+
+### Active clock
+- Press 'Clock' to start tracking your time
+  - Pressing again will turn it off
+- Press mini 'Envelope' to save as a new worklog
+- In opened screen you may enter
+  - Worklog comment
+  - Ticket worklog belongs to
+  - Change time and duration
+  
+#### Shortcuts
+- Press `cmd + enter` / `ctrl + enter` to save worklog
+- Press `cmd + f` / `ctrl + f` to enter ticket search screen
+- Press `esc` to close screen
+  
+#### Pro tips
+- Press 'Magnifying glass' to search for tickets
+- Entering comment / ticket code / change time will be 'remembered' when you close the screen
