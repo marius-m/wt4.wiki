@@ -15,5 +15,5 @@ You can use the app even without the connection to JIRA, but to take full advang
 
 There are two types of connections
 - Basic - most common one, easiest to set-up (This is probably probably you wanna use)
-- [OAuth](/set-up-auth) - more secure, but requires an additional set-up
+- [OAuth](Set-up-Auth) - more secure, but requires an additional set-up
 
