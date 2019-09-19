@@ -6,8 +6,8 @@ There are way more details how to use the tools, but here are the main aspects t
 
 Table of contents: 
 
-1. Set-up to JIRA account
-2. Main screen
+1. [Set-up to JIRA account](#Set-up)
+2. [Main screen](#Main-screen)
 3. Running the clock
 4. Custom worklogs
 5. Summary
