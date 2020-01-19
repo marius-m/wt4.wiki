@@ -24,7 +24,7 @@ Main screen presents your day / week worklogs in one screen.
 
 3. Last sync with JIRA
    - Every log you save is stored on your computer. Those logs need to be synchronized (Sent to JIRA). This action is done automatically after some time (~2 minutes) 
-   - Logs are not synchronized instantly for a purpose to making you time to update worklogs
+   - Logs are not synchronized instantly for a purpose to make you time to update worklogs
    - **Pro tip:** Short-cut to synchronize is `Cmd + r` or `Ctrl + r`
    
 4. Worklogs
@@ -50,7 +50,7 @@ Main screen presents your day / week worklogs in one screen.
        - App settings - configure app preferences
        - Statistics - graph for your current day / week
        - Credits - used libraries ant attributions
-       - Help - this wiki (~‾▿‾)~
+       - Help - this wiki ᕕ( ᐛ )ᕗ
        
 ![Demo settings](imgs/demo-settings.gif)
 
