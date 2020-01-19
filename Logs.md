@@ -3,7 +3,7 @@
 This tutorial will provide various ways to create / edit worklogs
 
 ## Active clock
-To use an active clock, follow these steps
+Here's how to save a log from an active clock
 
 - Click on clock `>` to start a clock
 - Clock again on the clock to open 'Log details' screen
