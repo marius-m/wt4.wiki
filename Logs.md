@@ -10,26 +10,25 @@ To use an active clock, follow these steps
 - Fill up details for a worklog
 - *Pro tip:* All details are optional, so you can save instantly without entering anything. But to synchronize with JIRA, you will need to enter a ticket number and a comment.
 
-![Demo logs 1](../imgs/demo-logs-1.png)
+![Demo logs 1](imgs/demo-logs-1.gif)
 
 - To update actively running clock, open 'Log details' and edit clock / date
     
-![Demo logs 2](imgs/demo-logs-2.png)
+![Demo logs 2](imgs/demo-logs-2.gif)
 
 ## Create worklogs with custom time
 
 There are multiple ways how you can create a worklog that does not use `Active clock`. This section will display a way to create a log and check `Updating` to set it's custom time.
 
-- There are multiple ways to create a new log without touching an 'Active clock'
-    - Double click on Calendar day / week view
+- Double click on Calendar day / week view
 
 ![Demo create 1](imgs/logs-create-1.png)
     
-    - Using context menu in Calendar day / week view
+- Using context menu in Calendar day / week view
     
 ![Demo create 2](imgs/logs-create-2.png)
     
-    - Using context menu in List view
+- Using context menu in List view
     
 ![Demo create 3](imgs/logs-create-3.png)
 
