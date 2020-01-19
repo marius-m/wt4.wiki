@@ -12,7 +12,7 @@ Main screen presents your day / week worklogs in one screen.
    - Press on `>` to start the clock
    - Press on running clock opens screen to save your log
    - Press on `x` would stop the running clock
-   - Short-cut to save log is `Cmd + s` or `Ctrl + s`
+   - **Pro tip:** Short-cut to save log is `Cmd + s` or `Ctrl + s`
    
 ![Demo clock](imgs/demo-clock.gif)
 
@@ -24,8 +24,8 @@ Main screen presents your day / week worklogs in one screen.
 
 3. Last sync with JIRA
    - Every log you save is stored on your computer. Those logs need to be synchronized (Sent to JIRA). This action is done automatically after some time (~2 minutes) 
-   - It's logs are not synchronized instantly, making you time to update worklogs if needed
-   - Short-cut to synchronize is `Cmd + r` or `Ctrl + r`
+   - Logs are not synchronized instantly for a purpose to making you time to update worklogs
+   - **Pro tip:** Short-cut to synchronize is `Cmd + r` or `Ctrl + r`
    
 4. Worklogs
    - Worklogs are displayed in different color. Each color means status of the worklog.
