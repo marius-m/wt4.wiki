@@ -65,27 +65,30 @@ After knowing the basics how to create / update worklogs you can combine some fu
 
 ### Cloning
 Sometimes it's easier to clone a worklog and update it instead of creating a new one to have it's ticket number or a comment
-    - Press secondary mouse on worklog
-    - Press 'Clone'
-    - After log is duplicated, update it with it's new position
-    - Cloned worklog will have the same ticket and comment
+
+- Press secondary mouse on worklog
+- Press 'Clone'
+- After log is duplicated, update it with it's new position
+- Cloned worklog will have the same ticket and comment
 
 ![Demo update pro 1](imgs/logs-update-pro-1.gif)
 
 ### Splitting
 Sometimes worklog you may want to split worklogs into multiple ones by using different messages and different ticket numbers. Here's how you do it
-    - Press secondary mouse on worklog
-    - Press 'Split'
-    - Use slider where the worklog should be split out
-    - Fill up details of both worklogs
+
+- Press secondary mouse on worklog
+- Press 'Split'
+- Use slider where the worklog should be split out
+- Fill up details of both worklogs
 
 ![Demo update pro 2](imgs/logs-update-pro-2.gif)
 
 ### Deleting
 Sometimes there is a worklog that you don't need. From context menu you can delete those. Deleting works on synchronized worklogs as well. 
-    - Press secondary mouse on worklog
-    - Press 'Delete'
-    - Worklog will be deleted
-    - Note: Green worklogs will be deleted after synchronization with JIRA
+
+- Press secondary mouse on worklog
+- Press 'Delete'
+- Worklog will be deleted
+- Note: Green worklogs will be deleted after synchronization with JIRA
 
 ![Demo update pro 3](imgs/logs-update-pro-3.gif)
