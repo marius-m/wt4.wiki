@@ -3,10 +3,12 @@
 This tutorial will provide various ways to create / edit worklogs
 
 ## Active clock
- - Click on clock `>` to start a clock
- - Clock again on the clock to open 'Log details' screen
- - Fill up details for a worklog
- - *Pro tip:* All details are optional, so you can save instantly without entering anything. But to synchronize with JIRA, you will need to enter a ticket number and a comment.
+To use an active clock, follow these steps
+
+- Click on clock `>` to start a clock
+- Clock again on the clock to open 'Log details' screen
+- Fill up details for a worklog
+- *Pro tip:* All details are optional, so you can save instantly without entering anything. But to synchronize with JIRA, you will need to enter a ticket number and a comment.
 
 ![Demo logs 1](imgs/demo-logs-1.png)
 
