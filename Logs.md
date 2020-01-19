@@ -22,15 +22,15 @@ There are multiple ways how you can create a worklog that does not use `Active c
 
 - Double click on Calendar day / week view
 
-![Demo create 1](imgs/logs-create-1.png)
+![Demo create 1](imgs/logs-create-1.gif)
     
 - Using context menu in Calendar day / week view
     
-![Demo create 2](imgs/logs-create-2.png)
+![Demo create 2](imgs/logs-create-2.gif)
     
 - Using context menu in List view
     
-![Demo create 3](imgs/logs-create-3.png)
+![Demo create 3](imgs/logs-create-3.gif)
 
     
 ## Updating logs
@@ -41,13 +41,13 @@ All worklogs can be edited (even those that are synchronized with JIRA - green o
 - Using Calendar day / week view
     - Press and hold `alt` button to enable calendar worklog update
     
-![Demo update 1](imgs/logs-update-1.png)
+![Demo update 1](imgs/logs-update-1.gif)
 
 - Using Calendar day / week view with precise log editing
     - Press on worklog to be edited
     - Change action you want to take on a worklog (MOVE / SCALE)
 
-![Demo update 2](imgs/logs-update-2.png)
+![Demo update 2](imgs/logs-update-2.gif)
 
 - Using 'Log details' precise editing
     - Press secondary mouse button on worklog for context menu
@@ -55,7 +55,7 @@ All worklogs can be edited (even those that are synchronized with JIRA - green o
     - Update it's date / time
     - Press 'Save'
 
-![Demo update 3](imgs/logs-update-3.png)
+![Demo update 3](imgs/logs-update-3.gif)
 
 ## Further way to create new logs
 After knowing the basics how to create / update worklogs you can combine some functions to easily generate new worklogs.
@@ -67,7 +67,7 @@ Sometimes it's easier to clone a worklog and update it instead of creating a new
     - After log is duplicated, update it with it's new position
     - Cloned worklog will have the same ticket and comment
 
-![Demo update pro 1](imgs/logs-update-pro-1.png)
+![Demo update pro 1](imgs/logs-update-pro-1.gif)
 
 ### Splitting
 Sometimes worklog you may want to split worklogs into multiple ones by using different messages and different ticket numbers. Here's how you do it
@@ -76,7 +76,7 @@ Sometimes worklog you may want to split worklogs into multiple ones by using dif
     - Use slider where the worklog should be split out
     - Fill up details of both worklogs
 
-![Demo update pro 2](imgs/logs-update-pro-2.png)
+![Demo update pro 2](imgs/logs-update-pro-2.gif)
 
 ### Deleting
 Sometimes there is a worklog that you don't need. From context menu you can delete those. Deleting works on synchronized worklogs as well. 
@@ -85,4 +85,4 @@ Sometimes there is a worklog that you don't need. From context menu you can dele
     - Worklog will be deleted
     - Note: Green worklogs will be deleted after synchronization with JIRA
 
-![Demo update pro 3](imgs/logs-update-pro-3.png)
+![Demo update pro 3](imgs/logs-update-pro-3.gif)
