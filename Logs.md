@@ -34,12 +34,15 @@ There are multiple ways how you can create a worklog that does not use `Active c
 
     
 ## Updating logs
-Whenever you have created a worklog, there are a couple of ways how you can edit them. 
+Whenever you have created a worklog, here is a couple of ways how you can edit them. 
 
 All worklogs can be edited (even those that are synchronized with JIRA - green ones).
 
 - Using Calendar day / week view
     - Press and hold `alt` button to enable calendar worklog update
+        - To move a worklog, drag the center of it
+        - To scale a worklog, drag edge of it
+    - This action can be moved through the days as well, whenever using week view
     
 ![Demo update 1](imgs/logs-update-1.gif)
 
