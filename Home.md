@@ -3,15 +3,6 @@ Brief description how to set-up and use the tool.
 
 Main purpose of the tool is to track your work through the day and log it to JIRA with least amount of hassle.
 
-## General
-There are more details how to use the tools, but here are the main aspects to get you going.
-
-Table of contents: 
-
-1. [Set-up to JIRA account](#Set-up)
-2. [Main screen](#Main-screen)
-3. Saving worklogs
-
 ## Main screen
 Main screen presents your day / week worklogs in one screen.
 
