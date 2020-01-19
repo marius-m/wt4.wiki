@@ -59,7 +59,7 @@ Main screen presents your day / week worklogs in one screen.
    - Change into week's view
    - Change into day's view as a list
    
-![Demo views](imgs/demo-views.gif
+![Demo views](imgs/demo-views.gif)
    
 ## Set-up
 You can use the app without the connection to JIRA, but to take full advangage of the app it's recommended to connect it. 
