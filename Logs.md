@@ -18,7 +18,7 @@ Here's how to save a log from an active clock
 
 ## Create worklogs with custom time
 
-There are multiple ways how you can create a worklog that does not use `Active clock`. This section will display a way to create a log and check `Updating` to set it's custom time.
+There are multiple ways how you can create a worklog that does not use `Active clock`. This section will display a way to create a custom log.
 
 - Double click on Calendar day / week view
 
