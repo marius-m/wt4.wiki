@@ -1,8 +1,10 @@
 # WT4
-Brief description how to set-up and run the tool.
+Brief description how to set-up and use the tool.
+
+Main purpose of the tool is to track your work through the day and log it to JIRA with least amount of hassle.
 
 ## General
-There are way more details how to use the tools, but here are the main aspects to get you going.
+There are more details how to use the tools, but here are the main aspects to get you going.
 
 Table of contents: 
 
@@ -10,60 +12,71 @@ Table of contents:
 2. [Main screen](#Main-screen)
 3. Saving worklogs
 
-## Set-up
-You can use the app even without the connection to JIRA, but to take full advangage of the app, it's recommended to connect. 
-
-There are two types of connections (Press to find out more)
-- [Basic](Set-up-Basic) - most common one, easiest to set-up (This is probably you wanna use)
-- [OAuth](Set-up-Auth) - more secure, but requires an additional set-up
-
 ## Main screen
-Main screen presents your whole day's worklogs.
+Main screen presents your day / week worklogs in one screen.
 
 ![Main overview](imgs/main_overview.png)
 
-1. Start / stop clock
-   - Press on 'Envelope' to save
-2. Change worklog view as
-   - Day's view
-   - Week's view
-   - Day's view as a list
-3. Settings
-   - Account settings - configure connection to JIRA
-   - Settings - basic summary of your day's work
-4. Worklogs. Different color represents their different state
-   - Green worklogs - synchronized with JIRA
-   - Yellow worklogs - waiting for synchronization (stored locally)
-5. Last time synchronized with JIRA
-   - This action occurs automatically or can be triggered by pressing on it
-
-#### Shortcuts
-- Press `cmd + s` / `ctrl + s` will activate 'Save' of new ticket 
-- Press and hold `alt` will enter 'Edit' mode
+1. Active clock
+   - Press on `>` to start the clock
+   - Press on running clock opens screen to save your log
+   - Press on `x` would stop the running clock
+   - Short-cut to save log is `Cmd + s` or `Ctrl + s`
    
-#### Pro tips
-- Double click on empty space will create new worklog
-- Secondary mouse click may show more options
-- Change the scale of current display by context menu (secondary click on empty calendar space)
-- Pressing and holding 'alt' will let you actively edit worklogs
+![Demo clock](imgs/demo-clock.gif)
 
-## Saving worklogs
-There are multiple ways to save / edit worklogs
+2. Current date
+   - Press on `<` or `>` to change to next day / week
+   - Press on date to open day selection
 
-### Active clock
-- Press 'Clock' to start tracking your time
-  - Pressing again will turn it off
-- Press mini 'Envelope' to save as a new worklog
-- In opened screen you may enter
-  - Worklog comment
-  - Ticket worklog belongs to
-  - Change time and duration
-  
-#### Shortcuts
-- Press `cmd + enter` / `ctrl + enter` to save worklog
-- Press `cmd + f` / `ctrl + f` to enter ticket search screen
-- Press `esc` to close screen
-  
-#### Pro tips
-- Press 'Magnifying glass' to search for tickets
-- Entering comment / ticket code / change time will be 'remembered' when you close the screen
+![Demo date](imgs/demo-date.gif)
+
+3. Last sync with JIRA
+   - Every log you save is stored on your computer. Those logs need to be synchronized (Sent to JIRA). This action is done automatically after some time (~2 minutes) 
+   - It's logs are not synchronized instantly, making you time to update worklogs if needed
+   - Short-cut to synchronize is `Cmd + r` or `Ctrl + r`
+   
+4. Worklogs
+   - Worklogs are displayed in different color. Each color means status of the worklog.
+       - Green worklogs - synchronized (visible in JIRA)
+       - Yellow worklogs - needs synchronization (stored on computer only, not in JIRA)
+   - Sometimes worklog might not be sent to JIRA after sync. That may mean: 
+       - Worklog does not have a ticket number
+       - Worklog does not have a comment
+       - Worklog is less than one minute
+       - JIRA might not be accepting worklog
+   - All of these statuses can be viewed inside the ticket
+
+![Demo sync](imgs/demo-sync.gif)
+
+5. Total worked hours
+   - Displays worked hours for active day
+   - In week view will display total worked hours for the whole week
+   
+6. Settings
+   - Various settings to configure your Account and app preferences
+       - Account settings - set-up your JIRA account
+       - App settings - configure app preferences
+       - Statistics - graph for your current day / week
+       - Credits - used libraries ant attributions
+       - Help - this wiki (~‾▿‾)~
+       
+![Demo settings](imgs/demo-settings.gif)
+
+7. Worklog views
+   - Change into day's view
+   - Change into week's view
+   - Change into day's view as a list
+   
+![Demo views](imgs/demo-views.gif
+   
+## Set-up
+You can use the app without the connection to JIRA, but to take full advangage of the app it's recommended to connect it. 
+
+You only need to set up the app only once.
+
+**Note: Users from iTo should use OAuth!**
+
+There are two types of connections (Press to find out more)
+- [OAuth](Set-up-Auth) - more secure, but requires an additional set-up
+- [Basic](Set-up-Basic) - most common one, easiest to set-up (This is probably you wanna use)
