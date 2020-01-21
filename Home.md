@@ -14,7 +14,6 @@ Main screen presents your day / week worklogs in one screen.
    - Press on `x` would stop the running clock
    - **Pro tip:** Short-cut to save log is `Cmd + s` or `Ctrl + s`
    
-![Demo clock](imgs/demo-clock.gif)
 [![Demo clock]({image-url})]({https://youtu.be/Lg6WOaxUXUk} "Demo clock")
 
 2. Current date
