@@ -15,6 +15,7 @@ Main screen presents your day / week worklogs in one screen.
    - **Pro tip:** Short-cut to save log is `Cmd + s` or `Ctrl + s`
    
 ![Demo clock](imgs/demo-clock.gif)
+[![Demo clock]({image-url})]({https://youtu.be/Lg6WOaxUXUk} "Demo clock")
 
 2. Current date
    - Press on `<` or `>` to change to next day / week
@@ -71,3 +72,7 @@ You only need to set up the app only once.
 There are two types of connections (Press to find out more)
 - [OAuth](Set-up-Auth) - more secure, but requires an additional set-up
 - [Basic](Set-up-Basic) - most common one, easiest to set-up (This is probably you wanna use)
+
+## Going deeper
+- Docs how to create / edit logs can be found https://github.com/marius-m/wt4/wiki/Logs
+- Docs how to find tickets can be found: TODO()
