@@ -14,11 +14,9 @@ Main screen presents your day / week worklogs in one screen.
    - Press on `x` would stop the running clock
    - **Pro tip:** Short-cut to save log is `Cmd + s` or `Ctrl + s`
    
-<a href="https://www.youtube.com/embed/Lg6WOaxUXUk" target="_blank"><img src="" alt="Clock demo" width="240" height="180" border="10" /></a>
+![Demo clock](imgs/demo-clock.gif)
 
-[![Clock demo](http://img.youtube.com/vi/Lg6WOaxUXUk/0.jpg)](http://www.youtube.com/watch?v=Lg6WOaxUXUk)
-
-
+   
 2. Current date
    - Press on `<` or `>` to change to next day / week
    - Press on date to open day selection
