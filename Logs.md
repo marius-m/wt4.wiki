@@ -6,7 +6,7 @@ This tutorial will provide various ways to create / edit worklogs
 Here's how to save a log from an active clock
 
 - Click on clock `>` to start a clock
-- Clock again on the clock to open 'Log details' screen
+- Click again on the clock to open 'Log details' screen
 - Fill up details for a worklog
 - *Pro tip:* All details are optional, so you can save instantly without entering anything. But to synchronize with JIRA, you will need to enter a ticket number and a comment.
 - To update actively running clock, open 'Log details' and edit clock / date
@@ -24,7 +24,7 @@ There are multiple ways how you can create a worklog that does not use `Active c
 [![Logs-demo-create](imgs2/log-demo-create_first.jpg)](https://www.youtube.com/watch?v=UTfQirAosTc)
     
 ## Updating logs
-Whenever you have created a worklog, here is a couple of ways how you can edit them. 
+Whenever you have created a worklog, here are a couple of ways how you can edit them. 
 
 All worklogs can be edited (even those that are synchronized with JIRA - green ones).
 
@@ -44,7 +44,7 @@ All worklogs can be edited (even those that are synchronized with JIRA - green o
     - Update it's date / time
     - Press 'Save'
 
-[![Logs-demo-update](imgs2/log-demo-update_first.jpg)](https://www.youtube.com/watch?v=_sxukjMAWAo)
+[![Logs-demo-update](imgs2/log-demo-update2_first.jpg)](https://www.youtube.com/watch?v=VjlOrfSOz4g)
 
 ## Further way to create new logs
 After knowing the basics how to create / update worklogs you can combine some functions to easily generate new worklogs.
