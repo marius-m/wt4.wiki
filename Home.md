@@ -8,7 +8,7 @@ Main screen presents your day / week worklogs in one screen.
 
 ![Main overview](imgs/main_overview.png)
 
-1. Active clock
+### 1. Active clock
    - Press on `>` to start the clock
    - Press on running clock opens screen to save your log
    - Press on `x` would stop the running clock
@@ -16,18 +16,16 @@ Main screen presents your day / week worklogs in one screen.
    
 [![Demo clock](imgs2/demo-clock_first.jpg)](https://www.youtube.com/watch?v=AHITeBc-tq4)
    
-2. Current date
+### 2. Current date
    - Press on `<` or `>` to change to next day / week
    - Press on date to open day selection
 
 [![Demo date](imgs2/demo-date_first.jpg)](https://www.youtube.com/watch?v=p_7AAEw45J8)
 
-3. Last sync with JIRA
+### 3,4 Last sync with JIRA / Worklogs
    - Every log you save is stored on your computer. Those logs need to be synchronized (Sent to JIRA). This action is done automatically after some time (~2 minutes) 
    - Logs are not synchronized instantly for a purpose to make you time to update worklogs
    - **Pro tip:** Short-cut to synchronize is `Cmd + r` or `Ctrl + r`
-   
-4. Worklogs
    - Worklogs are displayed in different color. Each color means status of the worklog.
        - Green worklogs - synchronized (visible in JIRA)
        - Yellow worklogs - needs synchronization (stored on computer only, not in JIRA)
@@ -40,11 +38,11 @@ Main screen presents your day / week worklogs in one screen.
 
 [![Demo logging](imgs2/demo-logging_first.jpg)](https://www.youtube.com/watch?v=L9ZI1duE2WU)
 
-5. Total worked hours
+### 5. Total worked hours
    - Displays worked hours for active day
    - In week view will display total worked hours for the whole week
    
-6. Settings
+### 6. Settings
    - Various settings to configure your Account and app preferences
        - Account settings - set-up your JIRA account
        - App settings - configure app preferences
@@ -52,7 +50,7 @@ Main screen presents your day / week worklogs in one screen.
        - Credits - used libraries ant attributions
        - Help - this wiki ᕕ( ᐛ )ᕗ
        
-7. Worklog views
+### 7. Worklog views
    - Change into day's view
    - Change into week's view
    - Change into day's view as a list
