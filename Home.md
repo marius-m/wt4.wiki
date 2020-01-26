@@ -20,7 +20,7 @@ Main screen presents your day / week worklogs in one screen.
    - Press on `<` or `>` to change to next day / week
    - Press on date to open day selection
 
-![Demo date](imgs/demo-date.gif)
+[![Demo date](imgs2/demo-date_first.jpg)](https://www.youtube.com/watch?v=p_7AAEw45J8)
 
 3. Last sync with JIRA
    - Every log you save is stored on your computer. Those logs need to be synchronized (Sent to JIRA). This action is done automatically after some time (~2 minutes) 
@@ -38,7 +38,7 @@ Main screen presents your day / week worklogs in one screen.
        - JIRA might not be accepting worklog
    - All of these statuses can be viewed inside the ticket
 
-![Demo sync](imgs/demo-sync.gif)
+[![Demo logging](imgs2/demo-logging_first.jpg)](https://www.youtube.com/watch?v=7AAEw45J8)
 
 5. Total worked hours
    - Displays worked hours for active day
@@ -52,14 +52,12 @@ Main screen presents your day / week worklogs in one screen.
        - Credits - used libraries ant attributions
        - Help - this wiki ᕕ( ᐛ )ᕗ
        
-![Demo settings](imgs/demo-settings.gif)
-
 7. Worklog views
    - Change into day's view
    - Change into week's view
    - Change into day's view as a list
    
-![Demo views](imgs/demo-views.gif)
+[![Demo views](imgs2/demo-views_first.jpg)](https://www.youtube.com/watch?v=45LOXxznQrg)
    
 ## Set-up
 You can use the app without the connection to JIRA, but to take full advangage of the app it's recommended to connect it. 
