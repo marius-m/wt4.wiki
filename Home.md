@@ -38,7 +38,7 @@ Main screen presents your day / week worklogs in one screen.
        - JIRA might not be accepting worklog
    - All of these statuses can be viewed inside the ticket
 
-[![Demo logging](imgs2/demo-logging_first.jpg)](https://www.youtube.com/watch?v=7AAEw45J8)
+[![Demo logging](imgs2/demo-logging_first.jpg)](https://www.youtube.com/watch?v=L9ZI1duE2WU)
 
 5. Total worked hours
    - Displays worked hours for active day
