@@ -3,6 +3,8 @@ Brief description how to set-up and use the tool.
 
 Main purpose of the tool is to track your work through the day and log it to JIRA with least amount of hassle.
 
+Documentation below will provide an overview how you can use the app, but for the app to connect to JIRA, check [Set-up](#Set-up) section.
+
 ## Main screen
 Main screen presents your day / week worklogs in one screen.
 
@@ -64,8 +66,8 @@ You only need to set up the app only once.
 
 **Note: Users from iTo should use OAuth!**
 
-There are two types of connections (Press to find out more)
-- [OAuth](Set-up-Auth) - more secure, but requires an additional set-up
+There are two types of connections:
+- [OAuth](Set-up-Auth) - more secure, but requires an additional set-up (If you're using iTo company build, use this!)
 - [Basic](Set-up-Basic) - most common one, easiest to set-up (This is probably you wanna use)
 
 ## Going deeper
