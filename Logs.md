@@ -4,7 +4,7 @@ This tutorial will provide various ways to create / edit worklogs
 
 And here is how 'Log details' screen looks like:
 
-![Log details screen]()
+![Log details screen](imgs2/logs-general.png)
 
 ## Active clock
 Here's how to save a log from an active clock

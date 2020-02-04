@@ -14,7 +14,7 @@ The easiest way to map a ticket to a work-log is to type in it's code. For ex.: 
 
 Same thing works, if you would *paste a link from JIRA* as well. It would find a ticket code automatically from a provided link.
 
-[![Paste in](imgs2/ticket-demo-paste_first.jpg)](https://www.youtube.com/watch?v=4R_8JDYoanw)
+[![Paste in video](imgs2/ticket-demo-paste_first.jpg)](https://www.youtube.com/watch?v=4R_8JDYoanw)
 
 ### Using search
 Another way is to find the tickets using 'search' function
@@ -30,7 +30,7 @@ Another way is to find the tickets using 'search' function
     - Add search term what you're looking for
     - Filter by selecting project you're looking in
     
-[![Ticket search](imgs2/ticket-demo-search_first.jpg)](https://www.youtube.com/watch?v=ve17GXvbHbk)
+[![Ticket search video](imgs2/ticket-demo-search_first.jpg)](https://www.youtube.com/watch?v=ve17GXvbHbk)
 
 ### Ticket filter
 - Too many tickets to choose from? Add a filter what you're looking at by:
@@ -40,7 +40,7 @@ Another way is to find the tickets using 'search' function
     - Select if you want to see tickets that you're assigned / reported / watching
     - Press 'Save and exit'
     
-[![Ticket filter](imgs2/tickets-demo-filter_first.jpg)](https://www.youtube.com/watch?v=n3kkrIrR5dY)
+[![Ticket filter video](imgs2/tickets-demo-filter_first.jpg)](https://www.youtube.com/watch?v=n3kkrIrR5dY)
 
 ### Troubleshooting
 - Created a ticket but cannot find it in the list ? 
@@ -66,4 +66,4 @@ Most of the time you'll probably be working on similar tickets through the whole
 - A list of recently used tickets is displayed
 - To select it, double click or after selection with keyboard 'Cmd + Enter' / 'Ctrl + enter'
 
-![Recent tickets](imgs/ticket-recents.png)
+![Recent tickets screenshot](imgs2/ticket-recents.png)
