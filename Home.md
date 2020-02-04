@@ -6,8 +6,10 @@ Main purpose of the tool is to track your work through the day and log it to JIR
 Documentation below will provide an overview how you can use the app, but for the app to connect to JIRA, check [Set-up](#Set-up) section.
 
 And here are in-depth details how to use some of the features of the app
-- Setting up [Basic auth](Set-up-basic) / [OAuth (iTo)](Set-up-OAuth)
+- Setting up [Basic auth](Set-up-basic) / [OAuth (iTo)](Set-up-OAuth) with JIRA
 - Creating / Updating logs: [Logs](Logs)
+- Searching for [Tickets](Tickets)
+- Tips on installing on [MacOS](Install-Mac) or [Windows](Install-Windows)
 
 ## Main screen
 Main screen presents your day / week worklogs in one screen.
