@@ -1,5 +1,5 @@
 # Tickets
-Even though app's main focus is to track your day from worklog perspective, It's essential to find tickets you're working on fast.
+Even though app's main focus is to track your day from work-log perspective, It's essential to find tickets you're working on fast.
 
 There are a couple of ways for finding tickets. This document will help you out to use some of those tools.
 
@@ -10,7 +10,7 @@ And here is how 'Ticket search' screen looks like:
 ## Binding tickets
 
 ### Pasting ticket code
-The easiest way to map a ticket to a worklog is to type in it's code. For ex.: DEV-111, DEV-222.
+The easiest way to map a ticket to a work-log is to type in it's code. For ex.: DEV-111, DEV-222.
 
 Same thing works, if you would *paste a link from JIRA* as well. It would find a ticket code automatically from a provided link.
 
@@ -19,13 +19,13 @@ Same thing works, if you would *paste a link from JIRA* as well. It would find a
 ### Using search
 Another way is to find the tickets using 'search' function
 
-- Create / Open worklog
+- Create / Open work-log
 - Press on 'Magnifying glass' to open ticket search screen
 - Here you'll find all the tickets that you're associated with
 - Find a ticket you're working on and double click on it
-- Selected ticket code will be associated with the worklog
+- Selected ticket code will be associated with the work-log
 
-### Narroing the search
+### Narrowing the search
 - There are couple of ways to narrow down the ticket you're looking for
     - Add search term what you're looking for
     - Filter by selecting project you're looking in
@@ -51,7 +51,7 @@ Another way is to find the tickets using 'search' function
     - Check if you're assigned / reported / watching a ticket (and not filtering it out)
 
 ### Short-cuts
-App is desinged to speed up by using shortcuts, here are a couple of them when using 'Ticket search' screen
+App is designed to speed up by using shortcuts, here are a couple of them when using 'Ticket search' screen
 - 'Cmd + f' or 'Ctrl + f' will open 'Ticket search' if you're in 'Log details'
 - 'Tab' or 'Shift + Tab' will focus on next / prev important input
     - Ex.: If you're in 'search term' input, 'Tab' would focus on 'ticket list'
