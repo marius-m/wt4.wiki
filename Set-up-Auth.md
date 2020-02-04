@@ -1,4 +1,3 @@
-# Set-up JIRA with OAuth
 Setting up connection to JIRA
 
 For this connection, JIRA has to be set-up properly by admins. If it's not, try using Basic connection.

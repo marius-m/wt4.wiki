@@ -1,4 +1,3 @@
-# Set-up Basic
 Setting up connection to JIRA
 
 ## Establish new connection
