@@ -75,5 +75,5 @@ There are two types of connections:
 - [Basic](Set-up-Basic) - most common one, easiest to set-up (This is probably you wanna use)
 
 ## Going deeper
-- Docs how to create / edit logs can be found [Logs](Logs)
-- Docs how to find tickets can be found [Tickets](Tickets)
+- Docs use [Logs](Logs)
+- Docs on searching [Tickets](Tickets)
