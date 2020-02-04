@@ -6,8 +6,8 @@ Main purpose of the tool is to track your work through the day and log it to JIR
 Documentation below will provide an overview how you can use the app, but for the app to connect to JIRA, check [Set-up](#Set-up) section.
 
 And here are in-depth details how to use some of the features of the app
-- Setting up [Basic auth](https://github.com/marius-m/wt4/wiki/Set-up-Basic) / [OAuth (iTo)](https://github.com/marius-m/wt4/wiki/Set-up-OAuth)
-- Creating / Updating logs: [Logs](https://github.com/marius-m/wt4/wiki/Logs)
+- Setting up [Basic auth](Set-up-basic) / [OAuth (iTo)](Set-up-OAuth)
+- Creating / Updating logs: [Logs](Logs)
 
 ## Main screen
 Main screen presents your day / week worklogs in one screen.
@@ -71,9 +71,9 @@ You only need to set up the app only once.
 **Note: Users from iTo should use OAuth!**
 
 There are two types of connections:
-- [OAuth](Set-up-Auth) - more secure, but requires an additional set-up (If you're using iTo company build, use this!)
+- [OAuth (iTo)](Set-up-OAuth) - more secure, but requires an additional set-up (If you're using iTo company build, use this!)
 - [Basic](Set-up-Basic) - most common one, easiest to set-up (This is probably you wanna use)
 
 ## Going deeper
-- Docs how to create / edit logs can be found [Logs](https://github.com/marius-m/wt4/wiki/Logs)
-- Docs how to find tickets can be found [Tickets](https://github.com/marius-m/wt4/wiki/Tickets)
+- Docs how to create / edit logs can be found [Logs](Logs)
+- Docs how to find tickets can be found [Tickets](Tickets)
