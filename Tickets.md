@@ -1,4 +1,3 @@
-# Tickets
 Even though app's main focus is to track your day from work-log perspective, It's essential to find tickets you're working on fast.
 
 There are a couple of ways for finding tickets. This document will help you out to use some of those tools.
