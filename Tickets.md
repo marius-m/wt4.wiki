@@ -25,6 +25,7 @@ Another way is to find the tickets using 'search' function
 - Find a ticket you're working on and double click on it
 - Selected ticket code will be associated with the worklog
 
+### Narroing the search
 - There are couple of ways to narrow down the ticket you're looking for
     - Add search term what you're looking for
     - Filter by selecting project you're looking in
