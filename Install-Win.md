@@ -1,0 +1,17 @@
+Having trouble installing app on Windows ? Here are some tips how to install it.
+
+- **Important**: Before running installer, make sure you close the app
+
+## 'Windows protected your PC'
+- If you see these screens, Windows is preventing from installing the app
+- Press 'More info'
+- Press 'Run anyway' to install the app
+
+![Windows installer workaround](imgs2/install-win1.png)
+
+## Still does not install
+- Is the installer preventing from installing, saying that app is running in the background ?
+    - It might be, that installer tried to close the app automatically, but is having trouble of doing so. Easiest way to work around that, restart the computer and try installing it again.
+
+## Why am I seeing those screens ?
+There are additional screen that the app is from an 'Identified developer'. That is the case, that the app is not registered anywhere and its free to use for your own personal needs. 
