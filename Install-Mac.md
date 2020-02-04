@@ -20,12 +20,12 @@ You can workaround the issue by:
 
 - Press secondary mouse button on the app icon in 'Finder'
 
-![Deny run2](imgs2/install-mac3.png)
+![Deny run2](imgs2/install-mac4.png)
 
 - And select 'Open'
 - This will change the pop-up allowing you to run the app
 
-![Deny run2](imgs2/install-mac4.png)
+![Deny run2](imgs2/install-mac5.png)
 
 - This only has to be done once after installing the app
 
