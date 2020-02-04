@@ -6,7 +6,8 @@ Main purpose of the tool is to track your work through the day and log it to JIR
 Documentation below will provide an overview how you can use the app, but for the app to connect to JIRA, check [Set-up](#Set-up) section.
 
 And here are in-depth details how to use some of the features of the app
-- Creating / Updating logs: https://github.com/marius-m/wt4/wiki/Logs
+- Setting up [Basic auth](https://github.com/marius-m/wt4/wiki/Set-up-Basic) / [OAuth (iTo)](https://github.com/marius-m/wt4/wiki/Set-up-OAuth)
+- Creating / Updating logs: [Logs](https://github.com/marius-m/wt4/wiki/Logs)
 
 ## Main screen
 Main screen presents your day / week worklogs in one screen.
@@ -74,5 +75,5 @@ There are two types of connections:
 - [Basic](Set-up-Basic) - most common one, easiest to set-up (This is probably you wanna use)
 
 ## Going deeper
-- Docs how to create / edit logs can be found https://github.com/marius-m/wt4/wiki/Logs
-- Docs how to find tickets can be found: TODO()
+- Docs how to create / edit logs can be found [Logs](https://github.com/marius-m/wt4/wiki/Logs)
+- Docs how to find tickets can be found [Tickets](https://github.com/marius-m/wt4/wiki/Tickets)
