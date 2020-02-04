@@ -3,7 +3,7 @@ Having trouble installing app on Windows ? Here are some tips how to install it.
 ## Installing the app
 
 - **Important**: Before running installer, make sure you close 'WT4' app if you have it already installed.
-- After downloading the 'WT4-<Version>.exe', double click to run it
+- After downloading the 'WT4.exe', double click to run it
 - Follow the instructions on install wizard to install the app
 
 ## Problem: 'Windows protected your PC'

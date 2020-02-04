@@ -3,7 +3,7 @@ Having trouble installing app on MacOS ? Here are some tips how to install it.
 ## Installing the app
 
 - **Important**: Before running installer, make sure you close 'WT4' app if you have it already installed.
-- After downloading the 'WT4-<Version>.dmg', double click to run it
+- After downloading the 'WT4.dmg', double click to run it
 - Move 'WT4.app' to 'Applications folder'
 
 ![Install drag](imgs2/install-mac1.png)
